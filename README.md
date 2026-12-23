@@ -1,5 +1,8 @@
 # SignalK Heel Angle Inclinometer
 
+> [!IMPORTANT]
+> **This project is archived and no longer maintained.** The same gauge is now built into [KIP](https://github.com/mxtommy/Kip), version 3.11 and later, as the **Level Gauge** widget. You no longer need this app to have it on a KIP dashboard. The code stays here for reference.
+
 A simple digital recreation of a classic analog heel angle inclinometer, featuring both fine (-5° to +5°) and coarse (-35° to +35°) scales. 
 
 ![Heel Angle Inclinometer Screenshot](screenshot.png)
@@ -73,10 +76,6 @@ http://your-signalk-server/heel-angle/?signalkHost=openplotter.local&signalkPort
    npm run dev
    ```
 5. Open http://localhost:5173 in your browser
-
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## License
 
